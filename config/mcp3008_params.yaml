@@ -1,0 +1,19 @@
+mcp3008_adc_node:
+  ros__parameters:
+    # ── Fake Mode ──────────────────────────────────────
+    fake_mode: true             # true: random data, false: real SPI
+
+    # ── SPI Settings ────────────────────────────────────
+    spi_bus: 0                  # SPI bus number (0 or 1)
+    spi_device: 0               # CE pin (0=CE0, 1=CE1)
+    spi_speed: 1000000          # SPI clock speed (Hz), max 3.6 MHz @ 5V
+
+    # ── Reference Voltage ───────────────────────────────
+    vref: 3.3                   # Reference voltage (Volts)
+
+    # ── Publish Rate ────────────────────────────────────
+    publish_rate: 10.0          # Hz
+
+    # ── Active Channels ─────────────────────────────────
+    #   List of single-ended channels to read (0-7)
+    active_channels: [0, 1, 2, 3, 4, 5, 6, 7]
